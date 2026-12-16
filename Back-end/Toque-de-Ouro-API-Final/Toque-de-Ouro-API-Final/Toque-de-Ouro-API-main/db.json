@@ -97,6 +97,30 @@
       ]
     },
     {
+      "id": 9,
+      "nome": "Tigela Kintsugi",
+      "descricaoCurta": "A arte de Kintsugi é quando a cerâmica quebrada é reparada, com prata dourada ou latão preenchendo as costuras. Esta metáfora nos representa quando estamos quebrados, podemos curar e nos tornar mais fortes, mais sábios e mais bonitos quando consertamos",
+      "descricaoLonga": "Esta deslumbrante tigela de cerâmica Blue Wave tem um belo padrão azul costeiro, contrastando maravilhosamente com as linhas douradas inseridas. Esta peça foi reparada com nossa técnica de conserto personalizada, misturamos os métodos tradicionais e modernos de cerâmica japonesa",
+      "preco": 150,
+      "ativo": true,
+      "imagem": "/images/products/TigelaKintsugi.jpg",
+      "categoriaIds": [
+        3
+      ]
+    },
+    {
+      "id": 10,
+      "nome": "Vaso Kintsugi",
+      "descricaoCurta": "Conjunto de chá em cerâmica com estampa floral azul, trazendo charme e delicadeza para seus momentos especiais.",
+      "descricaoLonga": "Conjunto artesanal de inspiração oriental, composto por bule e xícaras com delicada estampa floral azul. Ideal para servir chá com elegância e transformar momentos simples em experiências especiais.",
+      "preco": 249,
+      "ativo": true,
+      "imagem": "/images/products/VasoKintsugi.jpg",
+      "categoriaIds": [
+        3
+      ]
+    },
+    {
       "nome": "Vaso Floral",
       "descricaoCurta": "Nosso Vaso decorativo em cerâmica é uma peça clássica e atemporal.",
       "descricaoLonga": "Nosso Vaso decorativo em cerâmica é uma peça clássica e atemporal, perfeita para quem busca sofisticação e personalidade na decoração. Importado e cuidadosamente produzido, ele se destaca pelo acabamento refinado e delicados que remetem à estética oriental e à tradicional porcelana decorativa.",
@@ -159,6 +183,15 @@
       "nota": 8,
       "comentario": "Muito charmosa na sala. Recomendo!",
       "criadoEm": "2026-12-01T10:15:00.000Z"
+    },
+    {
+      "produtoId": 1,
+      "userId": 0,
+      "nomeAutor": "Karina",
+      "nota": 10,
+      "comentario": "Gostei muita dessa peça!",
+      "criadoEm": "2026-12-16T20:16:28.360Z",
+      "id": 3
     }
   ]
 }

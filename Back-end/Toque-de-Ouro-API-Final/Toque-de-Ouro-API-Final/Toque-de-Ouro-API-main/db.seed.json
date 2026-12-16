@@ -137,6 +137,24 @@
         "preco": 289,
         "ativo": true,
         "imagem": "img/produts/chá-floral.jpg"
+      },
+      {
+        "id": 9,
+        "nome": "Tigela Kintsugi",
+        "descricaoCurta": "A arte de Kintsugi é quando a cerâmica quebrada é reparada, com prata dourada ou latão preenchendo as costuras. Esta metáfora nos representa quando estamos quebrados, podemos curar e nos tornar mais fortes, mais sábios e mais bonitos quando consertamos",
+        "descricaoLonga": "Esta deslumbrante tigela de cerâmica Blue Wave tem um belo padrão azul costeiro, contrastando maravilhosamente com as linhas douradas inseridas. Esta peça foi reparada com nossa técnica de conserto personalizada, misturamos os métodos tradicionais e modernos de cerâmica japonesa",
+        "preco": 150,
+        "ativo": true,
+        "imagem": "img/produts/TigelaKintsugi.jpg"
+      },
+      {
+        "id": 10,
+        "nome": "Vaso Kintsugi",
+        "descricaoCurta": "Vaso restaurado com a técnica kintsugi.",
+        "descricaoLonga": "Vaso que carrega memória, restaurado através de várias peça que já foram completas.",
+        "preco": 249,
+        "ativo": true,
+        "imagem": "img/produts/VasoKintsugi.jpg"
       }
     ]
   }
